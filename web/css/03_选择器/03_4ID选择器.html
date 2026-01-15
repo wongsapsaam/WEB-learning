@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #text{
+            color: red;
+            font-size: 30px;
+        }
+    </style>
+</head>
+<body>
+    <!--
+    css文件中需要用#XX{}来选择
+    注意!!!  ID选择器只能使用一次,id是唯一的，不能以数字开头
+    error eg：
+    
+    <head>
+        ...
+        <style>
+            #text{
+            color:red;
+        }
+    </head>
+
+    <body>
+    <p id="text">hello</p>
+    <p id="text">world</p>
+    </body>
+    -->
+    <p id="text">hello</p>
+</body>
+</html>

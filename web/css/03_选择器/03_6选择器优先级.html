@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h3{
+            color: red;
+        }
+        .text{
+            color:green;
+        }
+        #mytext{
+            color: blue;
+        }
+
+        .t1{
+            color: red;
+        }
+        .t2{
+            color: green;
+        }
+    </style>
+</head>
+<body>
+    <!--
+    全局选择器：*
+    元素选择器：标签名称（p，h1~6，...）
+    类选择器：用.索引，class属性名
+    ID选择器：用#索引，id属性名，只能用一次
+    合并选择器：元素/类，用“，”连接多个元素
+    -->
+
+    <!--
+    css中，各选择器权重用数字衡量：
+    元素——1
+    类class——10
+    id——100
+    内联<p style{...}>——1000
+    优先级由高到地：内联>id>类class>元素
+    -->
+
+    <!--
+    当同个元素的选择器优先级相等时，代码由上往下执行，因此p标签显示为t2-green
+    -->
+
+    <h3 class="text" id="mytext" style="color:red;">this is a h3</h3>
+    <p class="t1 t2">this is a p</p>
+</body>
+</html>
