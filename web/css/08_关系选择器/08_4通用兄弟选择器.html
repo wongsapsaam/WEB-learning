@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h3~p{
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <h3>我是标题</h3>
+    <p>我是内容一</p>
+    <p>我是内容二</p>
+    <div>
+        <p>我是内容三</p>
+    </div>
+<!--
+    以上代码中，E~F的通用兄弟选择器会使h3后的p都变为红色，因此内容一和内容二都会变为红色
+    但是值得注意，内容三不会变色，是因为内容三并不是h3的兄弟元素，用人话来说内容三的p是h3的侄子
+-->
+</body>
+</html>

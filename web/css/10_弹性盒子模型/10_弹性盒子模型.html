@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            width: 500px;
+            height: 500px;
+            background-color: #555555;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+        }
+        .box1{
+            width: 100px;
+            height: 100px;
+            background-color: red;
+            flex-grow:2;
+
+        }
+        .box2{
+            width: 100px;
+            height: 100px;
+            background-color: green;
+            flex-grow:2;
+        }
+        .box3{
+            width: 100px;
+            height: 100px;
+            background-color: blue;
+            flex-grow: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box1"></div>
+        <div class="box2"></div>
+        <div class="box3"></div>
+        <!--
+        在container中，因为box1~3为块级元素，所以它们会在垂直方向上排列。
+        设置container的display为flex后，container变为弹性盒子模型，box1~3默认横向摆放
+            可通过flex-direction属性改变排列方向，row--横向，column--纵向，加上reverse可以调转顺序
+            还可以通过justify-content属性控制主轴（排列方向）上的对齐方式，center--居中，flex-start--起点对齐，flex-end--终点对齐，space-between--两端对齐，space-around--平均分布
+            还可以使用align-items属性控制侧轴（与排列方向垂直的方向）上的对齐方式，center--居中，flex-start--起点对齐，flex-end--终点对齐，stretch--拉伸填满
+        在box1~3中可以使用flex-grow调整弹性盒子在主轴方向上的伸缩比例
+    </div>
+</body>
+</html>

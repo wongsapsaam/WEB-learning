@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            width: 200px;
+            height:200px;
+            background-color: aqua;
+            float: left;
+        }
+
+        .container{
+            width: 400px;
+            height: 400px;
+            background-color: green;
+        }
+
+        img{
+            float: left;
+        }
+    </style>
+</head>
+<body>
+    <!--
+    浮动元素脱离文档流，不占据空间
+    浮动元素会向左或向右浮动，直到碰到容器边缘或另一个浮动元素
+    浮动元素会影响后续非浮动元素的位置，非浮动元素会环绕在浮动元素的旁边
+    -->
+    <div class="box"></div>
+    <div class="container"></div>
+    <img src="熊二.webp" alt="">
+    <img src="熊二.webp" alt="">
+</body>
+</html>

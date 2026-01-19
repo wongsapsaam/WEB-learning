@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+    </style>
+</head>
+<body>
+    <!--以下是标准流会出现的问题-->
+    <!--一，图片与块元素下对齐-->
+    <span>这是熊二</span>
+    <img src="熊二.webp" alt="熊二" title="熊二">
+    <!--二，空格折叠-->
+    <p>大家好,我是p标签</p>
+    <!--三，图片与图片之间有间距-->
+    <img src="熊二.webp" alt="">
+    <img src="熊二.webp" alt="">
+    <!--解决方法——脱离文档流，使用css-->
+</body>
+</html>

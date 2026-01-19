@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="center">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        ul li{
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+    <ul>
+        <li>列表一</li>
+        <li>列表二</li>
+        <li>列表三</li>
+        <div>
+            <ol>
+                <li>列表四</li>
+                <li>列表五</li>
+            </ol>
+        </div>
+    
+    </ul>
+<!--
+以上源代码中，ul的后代li被设置为蓝色字体，列表1~3为ul的子代，因此被设置为蓝色，
+而列表四、五为ul-div-ol-li，也是ul的后代，因此也被设置为蓝色字体
+-->
+</body>
+</html>
